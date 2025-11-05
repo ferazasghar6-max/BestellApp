@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Bestell App</title>
+        <link rel="icon" href="./img/Favicon/favicon-16x16.png" />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body onload="init()">
+        <header>
+            <img id="header-logo" src="./img/Logo/Bestell App- Logo.png" alt="" />
+            <button id="menu-img-btn">
+                <img id="menu-img" src="./img/Logo/menu.png" alt="" />
+            </button>
+        </header>
+
+        <main>
+            <section id="left-section">
+                <img
+                    id="img-main"
+                    src="./img/pizza-main.jpg"
+                    alt="Hier ist eine Pizza Magarita auf einem Teller der auf einem Schneidebrett liegt zu sehen. Außenrum liegen Tomaten"
+                />
+                <h1 id="pizza-h1">Paradise Pizza</h1>
+                <p id="raiting">Bewertung (4,2 von 5 Sternen)</p>
+                <nav id="nav-bar">
+                    <img id="arrow-img" src="./img/arrow.png" alt="" />
+                    <h2>Hauptgerichte</h2>
+                    <h3>Beilage</h3>
+                </nav>
+                <section id="main-content">
+                    <img id="img-second" src="./img/pizza-section.jpg" alt="" />
+                    <h2 id="subheading">Hauptgerichte</h2>
+                </section>
+            </section>
+
+            <section id="right-section">
+                <header id="right-header">
+                    <h2>Warenkorb</h2>
+                </header>
+
+                <section id="right-content">
+                </section>
+              
+                 <section id="table-amount">
+                 </section>
+                 <section id="close-basket-btn">
+
+                 </section>
+            </section>
+
+            <section id="overlay">
+                
+                <h2>Vielen Dank für Ihre Bestellung!</h2>
+                <h3>Ihre Bestellung wird in etwa 45 Min. geliefert</h3>
+                <button id="orderd-close" onclick="displayNone()">Schließen</button>
+                
+            </section>
+        </main>
+
+        <section id="basket-overlay">
+            
+        </section>
+
+
+        <section id="basket">
+        <button id="basket-btn" onclick="basketFlex(), renderBasketBtn()">Warenkorb</button>
+        </section>
+
+        <footer></footer>
+
+        <script src="script - Kopie.js"></script>
+    </body>
+</html>
