@@ -246,15 +246,14 @@ function basketNone() {
   document.body.classList.remove("no-scroll"); 
 }
 
-//#endregion
-
-//#region Templates
-
 function toDisplayEur(price)
 {
   //Gibt string zurück, 2 Nachkommastellen mit einem € am Ende
   return (price).toFixed(2).replace(".", ",") + "€";
 }
+//#endregion
+
+//#region Templates
 
 function getDishTemplate(dish){
   return `
