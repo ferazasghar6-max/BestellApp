@@ -141,20 +141,22 @@ function renderCosts(){
     }
     const dishPrice = document.getElementById("total-dish-costs");
     dishPrice.innerHTML = toDisplayEur(sum);
+    deliveryCosts(sum);
+  }
+}
 
+function deliveryCosts(sum){
     const deliveryCostRef = document.getElementById("delivery-costs");
     let deliveryCost = 0;
-
     if (sum < 50) {
     deliveryCost = 5.00;
     } else {
     deliveryCost = 10.00;
     }
-    deliveryCostRef.innerHTML = deliveryCost.toFixed(2) + "€";
+    deliveryCostRef.innerHTML = toDisplayEur(deliveryCost);
     const totalPriceRef = document.getElementById("total-costs");
     const totalPrice = sum + deliveryCost;
-    totalPriceRef.innerHTML = totalPrice.toFixed(2) + "€";
-  }
+    totalPriceRef.innerHTML = toDisplayEur(totalPrice); 
 }
 
 function renderEmpty(){
